@@ -3,9 +3,9 @@
 
 ## About This Project
 
-This is my beginner-level web development project, created as part of my practical learning journey with **Git and GitHub**.
+This is my beginner-level web development project, created as part of my practical learning journey with **HTML, CSS, JavaScript, Git, and GitHub**.
 
-The project consists of a simple landing page built using HTML, CSS, and JavaScript. Along with web development, I practised essential Git and GitHub commands to understand version control, repository management, commits, and pushing code to GitHub.
+The project consists of a simple personal landing page introducing myself and showcasing my learning journey. Along with web development, I practised essential Git and GitHub commands to understand version control, repository management, commits, branches, and pushing code to GitHub.
 
 ## Technologies Used
 
@@ -27,8 +27,6 @@ Amjad_New_project/
 ```
 
 ## Git & GitHub Commands Practised
-
-The following commands were practised during this project:
 
 ### 1. Initialize and Check Repository
 
@@ -122,11 +120,13 @@ Through this project, I practised:
 
 ## Author
 
-**Muhammad Aqib Amjad**
+**Muhammad Amjad Khan**
 
-Beginner Web Developer | Learning Git & GitHub
+Beginner Web Developer | Learning HTML, CSS, JavaScript, Git & GitHub
 
-**GitHub Repository:** https://github.com/mamjadkhan0537-arc/Amjad_New_project
+**GitHub:** [mamjadkhan0537-arc](https://github.com/mamjadkhan0537-arc)
+
+**Project Repository:** [Amjad_New_project](https://github.com/mamjadkhan0537-arc/Amjad_New_project)
 
 ---
 
